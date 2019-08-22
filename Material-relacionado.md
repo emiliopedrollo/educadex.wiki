@@ -1,3 +1,4 @@
  - [Blended Integrated Open Data](https://biod.c3sl.ufpr.br/)
  - [How to talk to your database](https://blog.einstein.ai/how-to-talk-to-your-database/)
  - [SQLNet](https://github.com/xiaojunxu/SQLNet)
+ - [Consulta a ontologias utilizando linguagem natural controlada](https://bdpi.usp.br/item/002448307)
